@@ -1,0 +1,33 @@
+{
+  "id": "mbt-decide-000",
+  "title": "Decide authoring + template formats and write the project framing (proposal stub)",
+  "project": "microbusiness-toolkit",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "microbusiness-toolkit is an open library of plain-language guides (CC-BY-4.0) and fill-in templates (CC0-1.0) for informal and micro-scale entrepreneurs, covering bookkeeping, pricing, and registration/formalization basics. No proposal file exists yet, and the schema, validation tooling, and authoring workflow all depend on choices that must be made before any seed authoring: the authoring format and the template artifact formats. Content is product-neutral and explicitly 'not professional advice'; regulated, jurisdiction-specific topics are medium risk and need a separate jurisdiction-pack track.",
+  "objective": "Lock the authoring format (structured JSON vs Markdown-with-front-matter) and the template artifact formats (CSV + OpenDocument + printable PDF), and write a short proposal stub recording scope, lane, the CC-BY-guides / CC0-templates license split, and the 'not advice' + product-neutrality stance, so schema and tooling work can begin against fixed decisions.",
+  "acceptanceCriteria": [
+    "Authoring format chosen and recorded with rationale; the schema/validation tooling will target that format.",
+    "Template artifact formats locked to CSV + OpenDocument + printable PDF (no proprietary-only formats).",
+    "License split recorded: guides CC-BY-4.0, templates CC0-1.0, code MIT.",
+    "A proposal stub is written to governance/proposals/microbusiness-toolkit.md capturing scope, beneficiaries, lane, license split, the 'not professional advice' stance, product-neutrality, and the principles-core vs jurisdiction-pack split.",
+    "Decisions D1-D6 from PLAN.md are reflected; this task blocks mbt-schema-001 and mbt-policy-003 finalization."
+  ],
+  "resources": [
+    "C:\\code\\elyos\\planning\\projects\\microbusiness-toolkit\\PLAN.md",
+    "C:\\code\\elyos\\packages\\schema\\src\\schemas.ts",
+    "C:\\code\\elyos\\docs\\good-deed-definition.md",
+    "C:\\code\\elyos\\CLAUDE.md"
+  ],
+  "output": "A merged document recording the authoring/template-format decisions and license split, plus a proposal stub at governance/proposals/microbusiness-toolkit.md, that unblocks the schema and policy tasks.",
+  "requestor": "",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
