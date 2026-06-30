@@ -1,0 +1,27 @@
+{
+  "id": "mbt-guide-507",
+  "title": "\"When (and why) to formalize\" decision-orientation guide (neutral, not advice)",
+  "project": "microbusiness-toolkit",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["economic-empowerment", "small-business", "open-education", "poverty-alleviation", "legal-literacy"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Many microentrepreneurs are uncertain whether to formalize their business (register, open a business bank account, become tax-aware). This guide helps them orient the decision — what benefits formalization generally brings (access to banking, contracts, formal markets, loans), what costs it typically involves (registration fees, compliance time), and what questions to ask before deciding — without advising them on what to do in their specific situation. It pairs with the M3 jurisdiction packs (mbt-guide-303/304/305) and must itself be framed as orientation ('consider these factors'), not advice ('you should/must register'). The framing is 'formalize when beneficial', never stigmatizing informal operators.",
+  "objective": "Author and merge a jurisdiction-neutral decision-orientation guide on when and why to formalize a microbusiness, framing the decision factors without advising individual operators, carrying the not-advice disclaimer, and pairing with the M3 jurisdiction packs.",
+  "acceptanceCriteria": [
+    "Guide covers: what formalization generally provides (banking access, contracts, formal markets, loan eligibility), what it generally costs (fees, compliance time, ongoing obligations), and the questions an operator should consider.",
+    "Explicitly does not advise the reader on whether they specifically should formalize; framing is 'consider these factors' and 'formalize when beneficial.'",
+    "Carries the standard not-advice disclaimer; riskTier is medium because the topic is adjacent to regulated domains.",
+    "Jurisdiction-neutral at the core; notes that specific thresholds, fees, and steps vary by jurisdiction and points to the jurisdiction packs (mbt-guide-303/304/305).",
+    ">= 2 authoritative independent citations (e.g., ILO, World Bank, or IFC guidance on SME formalization).",
+    "Schema-valid; editorially reviewed by someone other than the author; no evasion or disguise content."
+  ],
+  "output": "A merged, schema-valid (riskTier:medium), disclaimer-carrying decision-orientation guide on formalization, jurisdiction-neutral, with >= 2 citations and editorial review.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

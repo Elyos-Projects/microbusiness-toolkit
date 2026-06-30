@@ -1,0 +1,26 @@
+{
+  "id": "mbt-code-302",
+  "title": "CI rule: medium-risk => disclaimer + jurisdiction codes + recorded domain reviewer",
+  "project": "microbusiness-toolkit",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "The 'not-advice' policy (mbt-policy-003) and jurisdiction-pack process (mbt-guide-301) must be machine-enforced, not left to manual review. A CI rule is needed that fails any medium-risk resource missing its mandatory not-advice disclaimer, missing jurisdiction codes, or lacking a recorded jurisdiction-competent reviewer. A second lint rule must flag any resource whose content contains unresolved brand, bank, processor, or affiliate terms (product-neutrality lint). These rules make the policy enforceable at merge time.",
+  "objective": "Implement and merge CI rules that fail any riskTier:medium resource missing the not-advice disclaimer, jurisdiction codes, or a recorded domain reviewer; and that run a product-neutrality lint flagging unresolved brand/bank/processor/affiliate terms.",
+  "acceptanceCriteria": [
+    "CI fails any riskTier:medium resource that lacks notAdvice.required=true, a non-empty jurisdiction.codes array, or at least one recorded jurisdiction-competent reviewer in reviewers[].",
+    "CI fails any resource whose neutrality lint detects an unresolved brand, bank, payment-processor, or affiliate hit (configurable allow-list for generic terms).",
+    "Rules run on every PR and merge to main; failures produce actionable error messages indicating which field or lint rule triggered.",
+    "pnpm build && pnpm test && pnpm lint pass after the CI rule is added.",
+    "Rules are documented in the style guide (mbt-guide-002) and jurisdiction-pack process (mbt-guide-301)."
+  ],
+  "output": "A merged PR adding CI rules that enforce the not-advice disclaimer, jurisdiction codes, domain-reviewer recording, and product-neutrality lint for all medium-risk resources.",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "mbt-guide-303",
+  "title": "Registration basics — pilot jurisdiction pack (not advice)",
+  "project": "microbusiness-toolkit",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["economic-empowerment", "small-business", "open-education", "poverty-alleviation", "legal-literacy"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Business registration basics (what registration is, why it may be beneficial, broadly how it works in the pilot jurisdiction, and where to get official information) is medium-risk content because it is jurisdiction-specific. The framing must be 'formalize when beneficial,' never advising an individual whether or how they specifically must register (that is individualized advice, which is out of scope). The pilot jurisdiction is determined by the first partner (mbt-research-106 / Gate G1). This resource must carry the mandatory not-advice disclaimer and be reviewed by a jurisdiction-competent domain reviewer who is not the author.",
+  "objective": "Author and merge a plain-language guide to business registration basics for the pilot jurisdiction, framed as general information (not advice), with an 'as-of' date, an official government authority link, the mandatory not-advice disclaimer, and sign-off from a jurisdiction-competent domain reviewer.",
+  "acceptanceCriteria": [
+    "Explains generally how business registration works in the pilot jurisdiction: what it is, why it may be beneficial (access to banking, contracts, formal markets), and broadly what steps are involved.",
+    "Carries an 'as-of' date and a link to the official government business-registration authority for the pilot jurisdiction.",
+    "Carries the standard 'not professional advice' disclaimer prominently (top of resource and in all export formats).",
+    "Does not tell an individual whether or how they specifically must register; framing is 'formalize when beneficial,' never evasion.",
+    ">= 1 official-authority citation; reviewed and signed off by a jurisdiction-competent domain reviewer who is not the author; reviewer recorded in reviewers[].",
+    "Schema-valid (riskTier:medium); passes mbt-code-302 CI rules (disclaimer, jurisdiction codes, domain reviewer present)."
+  ],
+  "output": "A merged, schema-valid (riskTier:medium), disclaimer-carrying, 'as-of'-dated registration-basics guide for the pilot jurisdiction, signed off by a jurisdiction-competent domain reviewer.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

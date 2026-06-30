@@ -1,0 +1,27 @@
+{
+  "id": "mbt-guide-304",
+  "title": "Tax-registration & record-keeping-for-tax basics — pilot jurisdiction (not advice)",
+  "project": "microbusiness-toolkit",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation", "legal-literacy"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Tax-registration basics (what it means, what triggers it in the pilot jurisdiction, and what records to keep for tax purposes) is medium-risk content because it is jurisdiction-specific and adjacent to regulated tax advice. The guide must provide a plain-language overview with an 'as-of' date, an official-authority link, and the standard not-advice disclaimer. It must not contain tax-minimization or evasion content, and must not tell an individual what their specific tax obligation is (that is individualized advice). It depends on mbt-guide-301 (jurisdiction-pack process) and the pilot jurisdiction anchored by mbt-research-106.",
+  "objective": "Author and merge a plain-language guide to tax-registration and record-keeping for tax in the pilot jurisdiction, framed as general information (not advice), with an 'as-of' date, an official-authority link, the mandatory disclaimer, and domain-reviewer sign-off.",
+  "acceptanceCriteria": [
+    "Plain-language overview of tax-registration basics in the pilot jurisdiction: what it is, broadly what triggers it (turnover thresholds if publicly stated), and what records to keep.",
+    "Carries an 'as-of' date and a link to the official tax authority for the pilot jurisdiction.",
+    "Carries the standard 'not professional advice' disclaimer prominently in all formats.",
+    "No tax-minimization, avoidance, or evasion content; no individualized advice on specific tax obligations.",
+    "Reviewed and signed off by a jurisdiction-competent domain reviewer (not the author); reviewer recorded in reviewers[].",
+    "Schema-valid (riskTier:medium); passes mbt-code-302 CI rules."
+  ],
+  "output": "A merged, schema-valid (riskTier:medium), disclaimer-carrying, 'as-of'-dated tax-registration and record-keeping guide for the pilot jurisdiction, domain-reviewed and signed off.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

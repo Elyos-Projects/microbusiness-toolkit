@@ -1,0 +1,27 @@
+{
+  "id": "mbt-contrib-504",
+  "title": "External contribution + review-scaling model",
+  "project": "microbusiness-toolkit",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "As the toolkit grows, a single maintainer cannot scale authoring and review throughput. An external contribution model is needed that opens the content to community contributors while preserving the quality gates: author != reviewer, domain-reviewer for medium-risk content, arithmetic verification, and product-neutrality and not-advice checks. This model must not open a backdoor for UGC that bypasses the risk rubric or introduces for-profit bias. It must also address how to scale the domain-reviewer pool for jurisdiction packs.",
+  "objective": "Design and document an external contribution and review-scaling model that allows community contributors to author and translate resources while preserving all quality gates (author != reviewer, domain review for medium-risk, arithmetic verification, product-neutrality lint, not-advice check).",
+  "acceptanceCriteria": [
+    "Contribution process defined: how external contributors submit resources (PR-based), what template they use, and what automated checks run before human review.",
+    "Review roles defined: editorial reviewer (any qualified volunteer), domain reviewer (jurisdiction-competent, COI rule), arithmetic verifier, and maintainer final sign-off.",
+    "Model explicitly preserves: author != reviewer COI rule; domain review required for all medium-risk content; product-neutrality lint and not-advice check run in CI before any human review.",
+    "Domain-reviewer pool scaling addressed: how to recruit and vet jurisdiction-competent reviewers for new jurisdiction packs.",
+    "Model does not open a backdoor for sponsored or commercially biased content; product-neutrality and for-profit guardrails are maintained.",
+    "Document merged at governance/guides/contribution-model.md."
+  ],
+  "output": "A merged contribution and review-scaling model document at governance/guides/contribution-model.md defining the full process for external contributors and the domain-reviewer pool.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

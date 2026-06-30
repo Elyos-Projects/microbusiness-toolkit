@@ -1,0 +1,27 @@
+{
+  "id": "mbt-template-104",
+  "title": "Simple budget / cash-flow forecast + profit-calc template",
+  "project": "microbusiness-toolkit",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "A simple budget and cash-flow forecast template helps a microentrepreneur plan ahead: will there be enough money to buy stock next week? Will the business make a profit this month? These questions are the bridge between day-to-day record-keeping (mbt-template-005) and medium-term planning. The template should compute totals and a simple profit figure transparently, using formulas the operator can verify. It pairs with the bookkeeping guide (mbt-guide-101) and the pricing guide (mbt-guide-102), and its worked example uses synthetic figures tied to those guides.",
+  "objective": "Author and merge a simple budget/cash-flow forecast and profit-calculation template in CSV + ODS + PDF formats (CC0-1.0) and its accompanying guide (CC-BY-4.0), with transparent formulas, a synthetic worked example, and schema-validity.",
+  "acceptanceCriteria": [
+    "Template covers: planned income by category, planned expenses by category, cash-flow difference (income minus expenses) per period, and a simple profit figure.",
+    "All computed cells use transparent formulas the operator can verify; no proprietary macro or vendor lock-in.",
+    "Exported in CSV + ODS + PDF; CC0-1.0 license on template artifacts.",
+    "Accompanying guide (CC-BY-4.0) explains how to fill in the template and link it to the daily cash book (mbt-template-005); plain-language at approximately CEFR B1.",
+    "Worked example uses synthetic figures tied to the pricing guide (mbt-guide-102) scenario; arithmetic verified correct by reviewer.",
+    "Schema-valid; passes AJV CI validation; product-neutral (no software/app/bank recommendation)."
+  ],
+  "output": "Merged budget/cash-flow/profit-calc template files (CSV + ODS + PDF, CC0-1.0) and accompanying guide (CC-BY-4.0), schema-valid, with numerically verified synthetic worked example.",
+  "verifiedNeed": false,
+  "outputLicense": "CC0-1.0"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "mbt-site-201",
+  "title": "Static-site generator: render resources (accessible, low-bandwidth, print/offline)",
+  "project": "microbusiness-toolkit",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "The toolkit's schema-valid resources need a browsable public home. The static-site generator (SSG, decided in mbt-spike-006) must render every resource into an accessible, low-bandwidth, print/offline-friendly HTML page. The build must fail if any resource is schema-invalid or if a medium/high-risk resource is missing its required disclaimer. This task gates on Gate G1 (at least 1 partner verbally committed) — if G1 is no-go, the site-build is deferred and the downloadable pack (mbt-data-203) becomes the fallback delivered outcome.",
+  "objective": "Build and merge the static-site generator that renders all schema-valid microbusiness-toolkit resources into accessible, low-bandwidth, print/offline-friendly pages, with CI failing on any invalid or disclaimer-missing resource.",
+  "acceptanceCriteria": [
+    "Renders every schema-valid resource; build fails if any resource is schema-invalid or missing the required disclaimer for a regulated (medium/high-risk) topic.",
+    "Pages are low-bandwidth: minimal CSS/JS, images optional and lazy-loaded; total page weight target < 50 KB compressed for a typical guide page.",
+    "Print and offline-friendly: print stylesheet produces a clean, readable page; all essential content available without JavaScript.",
+    "Accessibility: keyboard navigation works; all images have alt text; color contrast meets WCAG-AA; semantic HTML headings used.",
+    "Build is deterministic and reproducible; pnpm build && pnpm test && pnpm lint pass.",
+    "Gated on Gate G1 (>= 1 partner verbally committed) and mbt-spike-006 SSG decision."
+  ],
+  "output": "A merged PR with the SSG build that renders all toolkit resources as accessible, low-bandwidth, print/offline-friendly pages, with CI enforcing schema-validity and disclaimer presence.",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

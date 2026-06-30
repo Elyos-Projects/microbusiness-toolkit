@@ -1,0 +1,26 @@
+{
+  "id": "mbt-guide-105",
+  "title": "Glossary + cross-link graph (terms <-> guides <-> templates)",
+  "project": "microbusiness-toolkit",
+  "type": "data",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "As the toolkit grows to a dozen or more guides and templates, users and intermediaries need to navigate it efficiently. A machine-readable glossary of key terms (each with a plain-language definition) and a cross-link graph connecting terms to the guides and templates that use or explain them provides the semantic layer the static-site explorer (mbt-site-202) uses for filtering and search. This dataset depends on guides mbt-guide-101 through mbt-template-104 being drafted so the vocabulary and cross-links are grounded in actual content.",
+  "objective": "Compile and merge a machine-readable glossary of key financial and business terms used across the toolkit (with plain-language definitions) and a cross-link graph mapping each term to the guides and templates that cover it, in a schema-valid dataset format.",
+  "acceptanceCriteria": [
+    "Glossary covers all key terms used across mbt-guide-101, mbt-guide-102, mbt-template-103, mbt-template-104, and mbt-template-005; each term has a plain-language definition at approximately CEFR B1.",
+    "Cross-link graph entries specify: term slug, definition, and an array of resource slugs (guides and templates) that use or explain the term.",
+    "Dataset is machine-readable (JSON or CSV), schema-valid, and licensed CC-BY-4.0.",
+    "No jurisdiction-specific or advice content in definitions; all definitions are product-neutral.",
+    "Merged only after mbt-guide-101 through mbt-template-104 are drafted so cross-links are accurate."
+  ],
+  "output": "A merged, machine-readable glossary and cross-link graph dataset (CC-BY-4.0) covering the toolkit's core vocabulary, suitable for powering the static-site search and filter (mbt-site-202).",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

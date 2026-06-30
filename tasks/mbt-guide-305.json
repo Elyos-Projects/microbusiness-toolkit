@@ -1,0 +1,27 @@
+{
+  "id": "mbt-guide-305",
+  "title": "Business-structure overview (sole trader vs registered) — neutral core + pilot pack",
+  "project": "microbusiness-toolkit",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["economic-empowerment", "small-business", "open-education", "poverty-alleviation", "legal-literacy"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Understanding the difference between operating informally, as a sole trader, and as a registered entity is foundational for the formalization decision. This guide has two layers: (a) a jurisdiction-neutral core explaining the general concepts (what informal operation means, what a sole trader or single-person business structure generally is, what registration generally does) and (b) a pilot-jurisdiction pack explaining the specific structures available and their general implications in that jurisdiction. The pilot-jurisdiction layer is medium-risk and requires the not-advice disclaimer and domain-reviewer sign-off.",
+  "objective": "Author and merge a business-structure overview combining a jurisdiction-neutral conceptual core and a pilot-jurisdiction pack, framed as general information (not advice), with appropriate disclaimers, official-authority links, 'as-of' dates, and domain-reviewer sign-off for the jurisdiction-specific layer.",
+  "acceptanceCriteria": [
+    "Jurisdiction-neutral core explains: what informal operation is, what a sole trader / single-person business structure generally means, what registration generally changes (liability, banking access, contracts, tax).",
+    "Pilot-jurisdiction pack explains the specific business structures available in the pilot jurisdiction, with official-authority links and 'as-of' dates.",
+    "Carries the standard 'not professional advice' disclaimer in all formats; does not advise an individual on which structure to choose.",
+    "Framing is 'formalize when beneficial'; no evasion or disguise guidance.",
+    "Domain-reviewer sign-off for the jurisdiction-specific layer; reviewer recorded in reviewers[].",
+    "Schema-valid (riskTier:medium); passes mbt-code-302 CI rules."
+  ],
+  "output": "A merged, schema-valid (riskTier:medium), disclaimer-carrying business-structure overview with a neutral core and a pilot-jurisdiction pack, domain-reviewed and 'as-of'-dated.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "mbt-repo-004",
+  "title": "Scaffold repo (TS/ESM/pnpm, lint, validate, CI)",
+  "project": "microbusiness-toolkit",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "The microbusiness-toolkit repo needs a working build/lint/test/validate pipeline before content authoring can begin with confidence. The scaffold must support TypeScript/ESM/pnpm workspaces (matching Elyos engineering conventions), AJV-based resource validation (from mbt-schema-001), CI on GitHub Actions, and produce clean output on pnpm build && pnpm test && pnpm lint. This task can begin in parallel with mbt-decide-000 and is independent of the schema and policy tasks.",
+  "objective": "Scaffold the microbusiness-toolkit repository with TypeScript/ESM/pnpm workspaces, a lint configuration, the AJV resource-validation script (stubbed until mbt-schema-001 is merged), GitHub Actions CI, and a passing pnpm build && pnpm test && pnpm lint run.",
+  "acceptanceCriteria": [
+    "Repository uses TypeScript/ESM/pnpm workspaces per Elyos engineering conventions.",
+    "pnpm build && pnpm test && pnpm lint all pass on the scaffolded repo.",
+    "GitHub Actions CI runs on every PR and merge to main; CI fails if any resource JSON is schema-invalid (once schema is wired).",
+    "A validate script stub is in place that can accept the resource JSON Schema from mbt-schema-001 without structural changes.",
+    "No secrets, tokens, or API keys are committed.",
+    "CONTRIBUTING.md and LICENSE files are present (MIT for code, with placeholders noting CC-BY-4.0 for guides and CC0-1.0 for templates)."
+  ],
+  "output": "A merged PR with the repo scaffold: pnpm workspace config, TypeScript/ESM setup, lint config, CI workflow, and validate stub, with all checks passing.",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

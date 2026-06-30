@@ -1,0 +1,25 @@
+{
+  "id": "mbt-spike-006",
+  "title": "SSG selection spike (Astro/Eleventy/other): WCAG-AA, low-bandwidth/offline, print, determinism, deps — decide before site-201",
+  "project": "microbusiness-toolkit",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "The static-site explorer (mbt-site-201) must render schema-valid resources in a way that is accessible (WCAG-AA), low-bandwidth, print/offline-friendly, and reproducibly buildable (deterministic output). The choice of static-site generator (SSG) — Astro, Eleventy, or another option — determines the build architecture for M2 and beyond. This spike must be completed and a decision recorded before site-201 begins, to avoid rework. Key criteria: WCAG-AA compliance out of the box or with minimal config; CSS/JS footprint small enough for low-bandwidth users; print stylesheet support; active maintenance and minimal dependency footprint.",
+  "objective": "Evaluate candidate SSGs (Astro, Eleventy, and at least one other) against the toolkit's requirements (WCAG-AA, low-bandwidth/offline, print, determinism, dependency footprint) and record a decision with rationale before mbt-site-201 begins.",
+  "acceptanceCriteria": [
+    "At least three SSG candidates evaluated (Astro, Eleventy, and one other) against: WCAG-AA support, low-bandwidth/offline friendliness, print/offline CSS support, build determinism, dependency count and maintenance status.",
+    "Decision recorded in a short decision document (governance/decisions/ssg-selection.md) with the chosen SSG, rationale, and the trade-offs of the alternatives.",
+    "Decision is made before mbt-site-201 begins; document is merged and referenced by site-201.",
+    "No proprietary or vendor-locked SSG is selected; the chosen SSG produces static output deployable to any static host."
+  ],
+  "output": "A merged decision document at governance/decisions/ssg-selection.md recording the chosen SSG, evaluation criteria, rationale, and alternatives considered, that mbt-site-201 can build against.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

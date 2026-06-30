@@ -1,0 +1,27 @@
+{
+  "id": "mbt-site-202",
+  "title": "Browse: topic + jurisdiction filter + search + download/print UI",
+  "project": "microbusiness-toolkit",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Once the SSG renders resources (mbt-site-201), users and intermediaries need to find the right resource quickly. The browse UI adds topic filtering (e.g., bookkeeping, pricing, registration), jurisdiction filtering (neutral vs specific packs), text search powered by the glossary (mbt-guide-105), and per-resource download/print buttons. The UI must work without JavaScript for basic browsing (progressive enhancement), be accessible (WCAG-AA), and remain low-bandwidth.",
+  "objective": "Build and merge the browse UI on top of the static site (mbt-site-201), adding topic and jurisdiction filter, text search using the glossary dataset, and per-resource download/print UI, all accessible and low-bandwidth.",
+  "acceptanceCriteria": [
+    "Topic filter lets users narrow by topic tag (bookkeeping, pricing, registration, etc.); jurisdiction filter distinguishes neutral from jurisdiction-specific packs.",
+    "Text search is powered by the glossary dataset (mbt-guide-105) and returns relevant resources.",
+    "Per-resource download buttons link to the CSV, ODS, and PDF artifacts where applicable; print button triggers a clean print view.",
+    "Basic browsing (topic list, resource pages) works without JavaScript (progressive enhancement); search/filter may require JS but degrades gracefully.",
+    "WCAG-AA accessibility: keyboard navigation, alt text, contrast, semantic HTML.",
+    "pnpm build && pnpm test && pnpm lint pass."
+  ],
+  "output": "A merged PR adding topic/jurisdiction filter, glossary-powered search, and download/print UI to the static site, accessible and low-bandwidth.",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "mbt-guide-102",
+  "title": "Pricing for profit: cost-based pricing + break-even (with worked examples)",
+  "project": "microbusiness-toolkit",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Under-pricing is one of the most common and damaging mistakes for microentrepreneurs: selling at a price that does not cover costs or the owner's own labor is economically invisible until the business fails. This guide teaches cost-based pricing (summing ingredients, materials, labor, and overhead), markup for profit, and break-even calculation (how many units must be sold to cover fixed costs). It is jurisdiction-neutral, product-neutral, and applies across trades (food, crafts, repairs, services). It pairs with the budget/cash-flow template (mbt-template-104).",
+  "objective": "Write and merge a jurisdiction-neutral, plain-language guide to cost-based pricing and break-even analysis for microbusinesses, with clear synthetic worked calculations verified by a reviewer.",
+  "acceptanceCriteria": [
+    "Explains cost-based pricing: listing all costs (materials, labor, overhead), applying a markup, arriving at a selling price.",
+    "Explains break-even: what fixed and variable costs are, how to calculate the break-even quantity, and why this matters.",
+    "Contains at least one clear synthetic worked calculation (e.g., a food seller or craft maker scenario) with figures labeled as invented; arithmetic verified correct by reviewer who is not the author.",
+    "Warns explicitly against under-pricing (selling below cost or without accounting for own labor).",
+    "Product-neutral: no brand, marketplace, or payment-processor content.",
+    ">= 2 authoritative independent citations.",
+    "Schema-valid; passes AJV CI validation; editorially reviewed by someone other than the author."
+  ],
+  "output": "A merged, schema-valid, editorially reviewed guide on cost-based pricing and break-even for microbusinesses, CC-BY-4.0, with numerically verified synthetic worked examples and >= 2 citations.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

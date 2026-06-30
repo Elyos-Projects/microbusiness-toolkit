@@ -1,0 +1,26 @@
+{
+  "id": "mbt-research-106",
+  "title": "Partner outreach packet + log first conversations (anchors first jurisdiction)",
+  "project": "microbusiness-toolkit",
+  "type": "research",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Partner adoption — at least one support organization actively using the toolkit with real beneficiaries — is the true outcome measure for microbusiness-toolkit. Without a partner, verifiedNeed remains false and the Definition of Shipped's 'adopted by >= 1 partner' clause is unmet. Target partner profiles include microfinance institutions, small-business development centers (SBDCs), women's/refugee entrepreneurship nonprofits, cooperative federations, and public-library small-business programs. The first partner also anchors the first jurisdiction pack (M3), providing the jurisdiction-competent domain reviewer. This task starts outreach and logs the first conversations.",
+  "objective": "Create a reusable partner outreach packet and send it to >= 1 target organization, logging at least one partner conversation with outcome and next step. The first interested partner's jurisdiction becomes the M3 anchor.",
+  "acceptanceCriteria": [
+    "Outreach packet describes the toolkit, its license split (CC-BY-4.0 guides / CC0-1.0 templates), the 'not professional advice' stance, the adoption ask, and the jurisdiction-pack collaboration model.",
+    ">= 1 packet sent to a target partner organization fitting the profile (MFI, SBDC, women's/refugee entrepreneurship nonprofit, cooperative federation, or public library program).",
+    ">= 1 partner conversation logged with: organization name, contact date, outcome (interested/not/deferred), next step, and candidate jurisdiction if applicable.",
+    "Honest status recorded: verifiedNeed flips to true only on written partner confirmation, not verbal interest.",
+    "If >= 1 partner is verbally committed, their candidate jurisdiction is recorded as the M3 anchor and the Gate G1 go/no-go decision is documented."
+  ],
+  "output": "A merged outreach packet document and a conversation log recording >= 1 partner contact with outcome and next step, anchoring (if partner is interested) the first jurisdiction for M3.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

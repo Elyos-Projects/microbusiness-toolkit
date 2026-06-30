@@ -1,0 +1,31 @@
+{
+  "id": "mbt-schema-001",
+  "title": "Define resource JSON Schema (+ AJV CI validation)",
+  "project": "microbusiness-toolkit",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Every guide and template in microbusiness-toolkit is a machine-readable, schema-validated resource. The resource schema is the authoritative contract that: (a) enables CI to enforce the 'not-advice' disclaimer on regulated resources; (b) locks the license split (CC-BY-4.0 guides / CC0-1.0 templates); (c) constrains the source-license allow-list; (d) requires synthetic worked examples and forbids real financial data; and (e) mandates domain-reviewer recording for medium-risk resources. This task depends on mbt-decide-000 (authoring format) and mbt-policy-003 (risk rubric) being merged first. AJV validation must run in CI and fail on any invalid resource.",
+  "objective": "Define and merge a JSON Schema (draft-07) for microbusiness-toolkit resources, covering all required fields (title, slug, type, topic, audience, readingLevel, language, jurisdiction, riskTier, notAdvice, productNeutral, body, workedExamples, templateArtifacts, sources, license, version, lastReviewed, reviewers), plus AJV-based CI validation that fails on any schema-invalid resource or any medium-risk resource missing its disclaimer/reviewer.",
+  "acceptanceCriteria": [
+    "Schema covers all required fields: title, slug, type (guide|template), topic, audience, readingLevel, language, jurisdiction{scope,codes}, riskTier, notAdvice{required,disclaimerId,statement}, productNeutral, body.sections, workedExamples[{syntheticData}], templateArtifacts[{file,format,license,isOriginal}], sources[{title,url,publisher,license,accessed,sourceVerified,note}], license, version, lastReviewed, reviewers.",
+    "riskTier is a closed enum (low|medium|high); schema auto-escalates to medium any resource with topic in {registration,formalization} or jurisdiction.scope != neutral, and requires notAdvice.required=true and >= 1 recorded reviewer for those.",
+    "templateArtifacts[].license constrained to {CC0-1.0, CC-BY-4.0}; sources[].license constrained to a closed allow-list of open/PD licenses; non-PD sources require sourceVerified:true.",
+    "AJV validation runs in CI and fails on any invalid resource file.",
+    "pnpm build && pnpm test && pnpm lint pass on the schema package.",
+    "Schema is written to the authoring format decided in mbt-decide-000 and reflects the risk rubric from mbt-policy-003."
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md"
+  ],
+  "output": "A merged PR adding the resource JSON Schema file and AJV CI validation script, with passing CI, that all subsequent authoring tasks must satisfy.",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "mbt-policy-003",
+  "title": "Write \"not-advice / jurisdiction / product-neutrality\" policy + medium/high risk rubric",
+  "project": "microbusiness-toolkit",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "microbusiness-toolkit content sits next to regulated domains: registration, tax, and formalization guidance is jurisdiction-specific and can constitute regulated advice if not carefully scoped. Before the schema (mbt-schema-001) can be finalized, a policy document must define: (a) what constitutes medium-risk vs low-risk vs high-risk content; (b) the mandatory 'not professional advice' disclaimer text and placement; (c) product-neutrality rules (no brand/bank/lender/processor/software recommendations, no affiliate links); and (d) explicit refusal rules. This policy is the human-readable companion to the schema's riskTier and notAdvice fields, and it must be merged and signed off by a domain reviewer before the schema is finalized.",
+  "objective": "Author and merge a policy document (governance/policies/not-advice-policy.md) that defines the medium/high-risk line, the mandatory disclaimer text, the product-neutrality rules, and the refusal rules for individualized advice, evasion guidance, and for-profit benefit. This document is the authoritative rubric that schema CI rules (mbt-code-302) and editorial reviewers enforce.",
+  "acceptanceCriteria": [
+    "Defines the medium/high-risk line: any registration, tax-registration, formalization, or jurisdiction-specific resource is riskTier:medium and requires the disclaimer plus a jurisdiction-competent reviewer; any individualized regulated advice auto-escalates to riskTier:high or is reframed to 'consult a qualified local adviser'.",
+    "Specifies the standard 'not professional advice' disclaimer text verbatim, plus where it must appear (top of each medium/high-risk resource, in every exported format).",
+    "States product-neutrality rules explicitly: no brand, bank, lender, payment processor, or software recommendations; no affiliate or sponsor links; CI lint flags unresolved hits.",
+    "States refusal rules: no evasion of legal/tax obligations, no laundering/disguise guidance, no content that primarily benefits a for-profit entity.",
+    "Specifies that framing must be 'formalize when beneficial,' never stigmatizing informal operators.",
+    "Merged before mbt-schema-001 is finalized; reviewed and signed off by a domain reviewer who is not the author."
+  ],
+  "output": "A merged policy document at governance/policies/not-advice-policy.md containing the risk rubric, disclaimer text, product-neutrality rules, and refusal rules, signed off by a domain reviewer, that mbt-schema-001 CI and mbt-code-302 can enforce.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

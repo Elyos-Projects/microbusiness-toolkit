@@ -1,0 +1,27 @@
+{
+  "id": "mbt-template-401",
+  "title": "Expansion batch: simple P&L, inventory log, savings/reinvestment planner (>= 3)",
+  "project": "microbusiness-toolkit",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "After the core cash book, invoice, and budget templates are published (M0-M1), the toolkit needs a broader set of practical tools. This expansion batch adds: (a) a simple profit-and-loss (P&L) statement template for summarizing a trading period; (b) an inventory log for businesses that hold stock; and (c) a savings and reinvestment planner to help microentrepreneurs separate profit from working capital and plan for growth. All templates are jurisdiction-neutral, CC0-1.0, exported in CSV + ODS + PDF, with accompanying brief guides (CC-BY-4.0).",
+  "objective": "Author and merge at least 3 expansion templates (simple P&L, inventory log, savings/reinvestment planner) in CSV + ODS + PDF formats (CC0-1.0) with brief accompanying guides (CC-BY-4.0), each schema-valid, editorially reviewed, with synthetic worked examples verified correct.",
+  "acceptanceCriteria": [
+    "At least 3 templates authored: simple P&L statement, inventory log, and savings/reinvestment planner.",
+    "Each template exported in CSV + ODS + PDF; CC0-1.0 license on all template artifacts.",
+    "Each template has a brief accompanying guide (CC-BY-4.0) with a synthetic worked example; arithmetic verified by a reviewer who is not the author.",
+    "All templates are jurisdiction-neutral; no brand, bank, or software recommendation.",
+    "All resources are schema-valid; pass AJV CI validation; editorially reviewed (author != reviewer).",
+    "Cross-links to related existing guides (mbt-guide-101, mbt-guide-102, mbt-template-104) are recorded in the glossary."
+  ],
+  "output": "At least 3 merged expansion templates (P&L, inventory log, savings planner) in CSV + ODS + PDF (CC0-1.0) with brief guides (CC-BY-4.0), schema-valid and editorially reviewed.",
+  "verifiedNeed": false,
+  "outputLicense": "CC0-1.0"
+}
