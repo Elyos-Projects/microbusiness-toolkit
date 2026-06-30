@@ -1,0 +1,27 @@
+{
+  "id": "mbt-site-204",
+  "title": "Deploy live toolkit (static hosting) + canonical attribution + offline pack",
+  "project": "microbusiness-toolkit",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "The final M2 step is deploying the static site to a public URL and wiring up canonical attribution and the offline downloadable pack link. The deployment must use static hosting (no server-side runtime required), produce a stable canonical URL per resource, display the correct license and attribution on each page, and link prominently to the versioned offline pack (mbt-data-203). CI should deploy automatically on merge to main.",
+  "objective": "Deploy the static toolkit site to a public, stable URL with canonical per-resource URLs, correct license/attribution display, and a prominent offline-pack download link, with CI auto-deploy on merge.",
+  "acceptanceCriteria": [
+    "Site deployed to a public, stable URL using static hosting (no server-side runtime required).",
+    "Each resource page has a canonical URL and displays the correct license (CC-BY-4.0 for guides, CC0-1.0 for templates) and attribution string.",
+    "Offline pack (mbt-data-203) is prominently linked from the site home and relevant pages.",
+    "CI auto-deploys on merge to main; deployment is reproducible and logged.",
+    "No server-side secrets or API keys in the deployment; no tracking scripts added without explicit consent decision.",
+    "pnpm build && pnpm test && pnpm lint pass; site passes basic accessibility check (keyboard nav, contrast, alt text)."
+  ],
+  "output": "Live toolkit site at a public, stable URL with canonical attribution, license display, and offline-pack link, auto-deployed from CI.",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

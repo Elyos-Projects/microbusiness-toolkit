@@ -1,0 +1,27 @@
+{
+  "id": "mbt-i18n-402",
+  "title": "Localization framework + translate the core pack into >= 1 partner language",
+  "project": "microbusiness-toolkit",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "translation",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "Many target beneficiaries are not native English speakers: the toolkit must be usable in the partner's language to be genuinely useful. A localization framework added to the static site (mbt-site-201) enables per-language variants of each resource. The first translation covers the jurisdiction-neutral core pack into at least one partner-relevant language (determined by the adopting partner from mbt-research-106). Translated regulated content must still carry the not-advice disclaimer and (for packs) domain review in-language where possible.",
+  "objective": "Add a localization framework to the toolkit site and translate the core jurisdiction-neutral pack (guides and templates) into at least one partner-relevant language, with reviewer sign-off and disclaimer preservation for regulated content.",
+  "acceptanceCriteria": [
+    "Localization framework added to the static site: per-language URL structure, language switcher, and build pipeline for multi-language resource variants.",
+    "Core jurisdiction-neutral pack (mbt-template-005, mbt-guide-101, mbt-guide-102, mbt-template-103, mbt-template-104) translated into at least one partner-relevant language.",
+    "Translated text reviewed by a native-speaker reviewer with subject-matter competence; reviewer recorded.",
+    "Translated regulated content (if any) still carries the not-advice disclaimer in the target language; domain review in-language where possible.",
+    "Translated templates are re-exported in CSV + ODS + PDF in the target language.",
+    "pnpm build && pnpm test && pnpm lint pass; schema-valid for all translated resource variants."
+  ],
+  "output": "A merged localization framework and core-pack translation into at least one partner language, with reviewer sign-off and disclaimer preservation for all regulated content.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

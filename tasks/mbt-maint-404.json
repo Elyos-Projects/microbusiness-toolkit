@@ -1,0 +1,26 @@
+{
+  "id": "mbt-maint-404",
+  "title": "Re-review cadence: refresh resources past lastReviewed (esp. jurisdiction packs vs law change)",
+  "project": "microbusiness-toolkit",
+  "type": "maintenance",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation", "legal-literacy"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Jurisdiction-specific content (registration, tax-registration, business structure) goes stale when laws, fees, thresholds, or procedures change. A formal re-review cadence — checking each jurisdiction pack against its official source at least annually and on any known law change — prevents the toolkit from distributing outdated regulated information. The re-review process should flag any resource whose 'as-of' date is more than 12 months old or whose official source has changed, and either update it or withdraw it with a clear notice.",
+  "objective": "Establish and document the re-review cadence for all toolkit resources, run the first full re-check of all jurisdiction packs against their official sources, and update or flag any resource whose 'as-of' date has expired or whose official source has changed.",
+  "acceptanceCriteria": [
+    "Re-review cadence documented: annual minimum for jurisdiction packs; on-law-change triggered by official-source monitoring; rolling >= 10% audit sample for neutral resources.",
+    "First full re-check run on all jurisdiction packs (mbt-guide-303, mbt-guide-304, mbt-guide-305): each checked against its official source; 'as-of' dates refreshed or the pack flagged/withdrawn with a clear notice.",
+    "Any resource with an expired 'as-of' date (> 12 months) or a changed official source is either updated or marked as under-review with a withdrawal notice in the resource metadata.",
+    "Cadence document merged at governance/guides/review-cadence.md.",
+    "Reviewed by a domain reviewer for the jurisdiction packs affected."
+  ],
+  "output": "A merged re-review cadence document, a first-pass re-check report on all jurisdiction packs, and updated 'as-of' dates or withdrawal notices for any stale resources.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

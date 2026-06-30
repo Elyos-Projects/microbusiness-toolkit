@@ -1,0 +1,27 @@
+{
+  "id": "mbt-research-403",
+  "title": "Confirm partner adoption + run beneficiary survey + collect use report",
+  "project": "microbusiness-toolkit",
+  "type": "research",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Partner adoption and beneficiary outcomes are the true measure of success for microbusiness-toolkit. This task converts verbal partner interest (mbt-research-106) into written confirmation, runs a beneficiary survey through the partner, and collects a use report. The survey instrument (designed in mbt-research-506) targets >= 20 respondents over a rolling 90-day window, is literacy-appropriate, and captures usefulness and behavior-change metrics. verifiedNeed flips to true only on written partner confirmation. This task is on the M4 critical path and directly supports the Definition of Shipped.",
+  "objective": "Secure written confirmation from at least one partner that they have adopted the toolkit with real beneficiaries, run the beneficiary survey through the partner, and collect a use report with outcome data.",
+  "acceptanceCriteria": [
+    ">= 1 support organization confirms adoption in writing (email, MOU, or signed letter).",
+    "Use report collected: how the toolkit is used (training, self-study, print distribution), with beneficiary count and basic demographic context.",
+    "Beneficiary survey run by the partner: >= 20 respondents over a rolling 90-day window; de-identified; using the survey instrument from mbt-research-506.",
+    ">= 80% usefulness target and >= 40% behavior-change target reported honestly (met or not met, not rounded up).",
+    "verifiedNeed updated to true in the relevant task JSON files on written confirmation.",
+    ">= 1 documented external reuse (translation, print distribution, course integration, or equivalent)."
+  ],
+  "output": "Written partner adoption confirmation, a use report, and de-identified beneficiary survey results (>= 20 respondents), with honest outcome metrics and verifiedNeed updated to true.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

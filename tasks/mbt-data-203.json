@@ -1,0 +1,27 @@
+{
+  "id": "mbt-data-203",
+  "title": "Publish versioned pack (CC-BY guides + CC0 templates) + provenance manifest",
+  "project": "microbusiness-toolkit",
+  "type": "data",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Whether or not the hosted site (mbt-site-201) goes live (Gate G1), the corpus must be publishable as a versioned downloadable pack. This pack is the fallback 'delivered' outcome if no partner is committed at Gate G1. It bundles all guides (CC-BY-4.0) and templates (CSV + ODS + PDF, CC0-1.0) with a provenance manifest listing per-resource license, version, lastReviewed date, sources, and attribution string. The manifest enables partners to remix, translate, and redistribute with correct attribution.",
+  "objective": "Build and publish a versioned downloadable pack containing all toolkit guides (CC-BY-4.0) and templates (CC0-1.0), with a provenance manifest covering per-resource license, version, lastReviewed, sources, and the attribution string for the CC-BY component.",
+  "acceptanceCriteria": [
+    "Full corpus exported as a single versioned pack (e.g., a zip archive with a clear version number in the filename).",
+    "Guides labeled CC-BY-4.0; templates labeled CC0-1.0; per-resource license is explicit in both the manifest and the individual file headers where applicable.",
+    "Provenance manifest includes per-resource: slug, title, license, version, lastReviewed, sources[], and attribution string.",
+    "Attribution string for the CC-BY component is published and correct.",
+    "Pack is machine-readable and reproducibly buildable from CI; pnpm build produces the pack deterministically.",
+    "Pack is published to a public, stable URL (e.g., GitHub Releases or equivalent)."
+  ],
+  "output": "A versioned downloadable pack published at a stable public URL, with a provenance manifest covering all resources, correct per-artifact licensing, and the CC-BY attribution string.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

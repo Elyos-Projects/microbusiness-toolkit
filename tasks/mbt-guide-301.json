@@ -1,0 +1,27 @@
+{
+  "id": "mbt-guide-301",
+  "title": "Jurisdiction-pack authoring + local-expert review process doc",
+  "project": "microbusiness-toolkit",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation", "legal-literacy"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Jurisdiction packs (registration basics, tax-registration, business structure) are medium-risk content because they are jurisdiction-specific and touch regulated domains. Before any pack can be authored (mbt-guide-303 through mbt-guide-305), a process document must define: how a jurisdiction pack is scoped, what makes a qualified local-expert (domain) reviewer, the COI rule (author != reviewer), the 'as-of' date and recency requirement, the mandatory disclaimer placement, and the SLA for domain review (>= 2 resources/week, <= 5 business days). This document is itself medium-risk because it governs regulated-domain content.",
+  "objective": "Write and merge the jurisdiction-pack authoring and local-expert review process document, defining scope, reviewer qualifications, COI rules, recency requirements, disclaimer placement, and review SLA, before any M3 jurisdiction-pack authoring begins.",
+  "acceptanceCriteria": [
+    "Defines what constitutes a jurisdiction pack: a set of resources scoped to one jurisdiction's rules for registration, tax-registration, or business structure.",
+    "Defines reviewer qualifications: accountant, SBDC adviser, legal-aid worker, or equivalent local professional competent in the jurisdiction; explicit COI rule (author != reviewer, even partner staff).",
+    "Specifies the 'as-of' date requirement: every jurisdiction-specific fact must carry an 'as-of' date and a link to the official government authority.",
+    "States the mandatory 'not professional advice' disclaimer placement and the requirement that it appear in every format (HTML, PDF, print).",
+    "Specifies the domain-review SLA: >= 2 resources/week cleared, <= 5 business-day turnaround; if reviewer capacity is short, throttle authoring rather than queue unreviewed content.",
+    "Merged before any mbt-guide-303/304/305 authoring begins; reviewed by a domain reviewer."
+  ],
+  "output": "A merged process document at governance/guides/jurisdiction-pack-process.md defining the authoring scope, reviewer qualifications, COI rules, recency requirements, disclaimer placement, and domain-review SLA for all jurisdiction packs.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "mbt-template-005",
+  "title": "Reference resource: simple income/expense cash book (CSV+ODS+PDF) + its guide",
+  "project": "microbusiness-toolkit",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "microbusiness-toolkit needs a reference resource — the first schema-valid, editorially reviewed, fully exported content item — to prove the end-to-end authoring pipeline works before M1 seed content begins. The simple income/expense cash book (a two-column daily ledger tracking money in and money out) is the simplest possible useful template for a microentrepreneur and has no jurisdiction-specific content. It must be exported in CSV + ODS + PDF (no proprietary-only formats), carry CC0-1.0 on the template and CC-BY-4.0 on its accompanying guide, and include a worked example using synthetic figures.",
+  "objective": "Author and merge the reference cash-book template (CSV + ODS + PDF, CC0-1.0) and its plain-language guide (CC-BY-4.0), schema-validated, editorially reviewed by someone other than the author, with a synthetic worked example verified for arithmetic correctness.",
+  "acceptanceCriteria": [
+    "Original template (not copied); the cash book computes simple totals transparently; no proprietary-only formats.",
+    "Exported in CSV + ODS (OpenDocument Spreadsheet) + PDF formats; CC0-1.0 license on the template artifact.",
+    "Accompanying guide is CC-BY-4.0, plain-language (approximately CEFR B1), explains what each column means and how to use the template.",
+    "Worked example uses synthetic figures labeled as invented; arithmetic is verified correct by the reviewer.",
+    "Schema-valid against the resource schema from mbt-schema-001; passes AJV CI validation.",
+    "Editorially reviewed by someone other than the author; no brand or product content; not-advice checklist signed off."
+  ],
+  "output": "Merged cash-book template files (CSV + ODS + PDF, CC0-1.0) and accompanying guide document (CC-BY-4.0) that are schema-valid and pass editorial review, proving the end-to-end authoring pipeline.",
+  "verifiedNeed": false,
+  "outputLicense": "CC0-1.0"
+}

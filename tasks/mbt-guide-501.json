@@ -1,0 +1,27 @@
+{
+  "id": "mbt-guide-501",
+  "title": "Additional jurisdiction packs (2nd, 3rd countries)",
+  "project": "microbusiness-toolkit",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["economic-empowerment", "small-business", "open-education", "poverty-alleviation", "legal-literacy"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "After the pilot jurisdiction pack (M3) proves the process, additional jurisdiction packs can be authored for 2nd and 3rd countries. Each pack is medium-risk, requires a jurisdiction-competent domain reviewer independent of the author, and must follow the jurisdiction-pack authoring process (mbt-guide-301). Packs should be added one expert-reviewed pilot at a time, throttled to available domain-reviewer capacity, not queued unreviewed. Each new jurisdiction must be anchored by partner demand or a confirmed local expert.",
+  "objective": "Author and merge jurisdiction packs (registration basics, tax-registration basics, business-structure overview) for at least 2 additional jurisdictions beyond the M3 pilot, each with a jurisdiction-competent domain reviewer, 'as-of' dates, official-authority links, and the mandatory not-advice disclaimer.",
+  "acceptanceCriteria": [
+    "At least 2 additional jurisdiction packs authored (one pack per jurisdiction); each covering registration basics, tax-registration basics, and business-structure overview.",
+    "Each pack has a jurisdiction-competent domain reviewer who is not the author; reviewer recorded in reviewers[].",
+    "Each jurisdiction-specific fact carries an 'as-of' date and an official-authority link.",
+    "Mandatory not-advice disclaimer present in all formats; schema-valid (riskTier:medium); passes mbt-code-302 CI rules.",
+    "Authoring is throttled to domain-reviewer throughput (>= 2 resources/week SLA); no unreviewed content queued.",
+    "Each new jurisdiction is anchored by partner demand or a confirmed local expert, not arbitrarily chosen."
+  ],
+  "output": "Merged jurisdiction packs for at least 2 additional countries beyond the M3 pilot, each domain-reviewed, 'as-of'-dated, disclaimer-carrying, and schema-valid.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

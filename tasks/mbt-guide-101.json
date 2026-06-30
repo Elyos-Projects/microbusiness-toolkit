@@ -1,0 +1,27 @@
+{
+  "id": "mbt-guide-101",
+  "title": "Bookkeeping basics + separating personal/business money (jurisdiction-neutral)",
+  "project": "microbusiness-toolkit",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Keeping simple records and separating personal money from business money are the foundational financial-literacy skills for a microbusiness. Without them, owners cannot know if they are profitable, cannot manage cash flow, and cannot demonstrate their finances to a microfinance lender. This guide covers: why to keep records, what records to keep, the simple income/expense method, and why mixing personal and business money causes problems. It is jurisdiction-neutral (no bank, tax, or registration specifics) and pairs with the cash-book template (mbt-template-005) and the budget template (mbt-template-104).",
+  "objective": "Write and merge a jurisdiction-neutral, plain-language guide to bookkeeping basics and personal/business money separation, suitable for informal and micro-scale entrepreneurs, with a synthetic worked example tied to the cash-book template (mbt-template-005).",
+  "acceptanceCriteria": [
+    "Plain-language writing at approximately CEFR B1; teaches recording income/expenses and keeping personal vs business money separate.",
+    "Synthetic worked example tied to the cash-book template (mbt-template-005 or mbt-template-104); no real person's financial data; arithmetic verified by reviewer.",
+    "Product-neutral: no bank, app, or software recommendation; no affiliate links.",
+    ">= 2 authoritative independent citations (e.g., ILO, World Bank, or SBDC guidance on microenterprise financial literacy).",
+    "Schema-valid against the resource schema from mbt-schema-001; passes AJV CI validation.",
+    "Editorially reviewed by someone other than the author; author != reviewer confirmed."
+  ],
+  "output": "A merged, schema-valid, editorially reviewed guide on bookkeeping basics and personal/business money separation, CC-BY-4.0, with synthetic worked example and >= 2 citations.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "mbt-guide-002",
+  "title": "Write editorial + plain-language style guide + reviewer checklist",
+  "project": "microbusiness-toolkit",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "microbusiness-toolkit targets beneficiaries with constrained literacy, numeracy, and time. Without a shared style guide and reviewer checklist, authoring tasks will produce inconsistent, inaccessible content. This guide sets the plain-language standard (approximately CEFR B1), the worked-example conventions, the citation requirements, and the reviewer sign-off checklist. It depends on mbt-schema-001 being merged so it can reference concrete schema fields. All M1+ authoring tasks (writing and data) depend on this guide being in place.",
+  "objective": "Write and merge an editorial style guide (governance/guides/style-guide.md) covering: plain-language writing standard (CEFR B1 target, sentence length, active voice, jargon avoidance); synthetic worked-example conventions (no real financial data, arithmetic verification required); citation format and minimum citation requirements (>= 2 authoritative independent sources per resource); the 'not-advice' and product-neutrality checklist items every author must confirm; the reviewer checklist (editorial, arithmetic, disclaimer, product-neutrality, schema-validity).",
+  "acceptanceCriteria": [
+    "Plain-language standard defined: approximately CEFR B1 reading level, short sentences, active voice, jargon explained on first use, numerals used for all numbers in examples.",
+    "Synthetic worked-example conventions stated: all financial figures are invented and labeled as such; arithmetic is verified by a reviewer who is not the author; no real person's data.",
+    "Citation requirements: >= 2 authoritative independent citations per resource; jurisdiction packs require >= 1 official government authority citation.",
+    "Author checklist includes: plain-language bar, synthetic worked examples, >= 2 citations, not-advice disclaimer present (for medium-risk), product-neutrality confirmed, no evasion/laundering content.",
+    "Reviewer checklist includes: plain-language bar, arithmetic correctness, disclaimer placement, product-neutrality scan, schema-validity, and author != reviewer.",
+    "Guide is merged and referenced by all M1+ authoring tasks."
+  ],
+  "output": "A merged style guide at governance/guides/style-guide.md with the plain-language standard, worked-example conventions, citation requirements, and author/reviewer checklists, that all subsequent authoring tasks must follow.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

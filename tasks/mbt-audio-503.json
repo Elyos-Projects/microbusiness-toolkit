@@ -1,0 +1,27 @@
+{
+  "id": "mbt-audio-503",
+  "title": "Read-aloud audio for core guides",
+  "project": "microbusiness-toolkit",
+  "type": "data",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Beneficiaries with low literacy or who are mobile-only may prefer to listen to guides rather than read them. Read-aloud audio versions of the core guides — produced in an open format (Ogg Vorbis or MP3), licensed CC-BY-4.0, and hosted for offline download — extend the toolkit's reach to this group. This task links to the read-aloud-audio sibling project in the Elyos portfolio. Audio must not be AI-generated with a voice the licensee does not have the right to use; human narration or a clearly licensed TTS voice is required.",
+  "objective": "Produce read-aloud audio files for the core jurisdiction-neutral guides (mbt-guide-101, mbt-guide-102, and at least mbt-template-005's guide) in an open format (Ogg Vorbis or MP3), CC-BY-4.0, with correct attribution and offline-download support.",
+  "acceptanceCriteria": [
+    "Audio produced for at least the core guides: mbt-template-005's guide, mbt-guide-101, and mbt-guide-102.",
+    "Audio in open format (Ogg Vorbis or MP3); files are small enough for low-bandwidth download (< 5 MB per guide).",
+    "Voice is either human narration or a TTS voice for which the project holds the appropriate license; no unlicensed AI voice.",
+    "Audio files are CC-BY-4.0; attribution metadata (narrator/voice credit, date) included in file tags.",
+    "Audio files available for offline download from the toolkit site and in the versioned pack.",
+    "Audio quality is clear and at an appropriate reading pace for CEFR B1 listeners."
+  ],
+  "output": "A dataset of read-aloud audio files (Ogg Vorbis or MP3, CC-BY-4.0) for the core guides, available for offline download, with correct attribution metadata.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

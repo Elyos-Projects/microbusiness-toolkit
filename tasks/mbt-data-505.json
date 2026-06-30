@@ -1,0 +1,27 @@
+{
+  "id": "mbt-data-505",
+  "title": "Structured export / API over the resource corpus",
+  "project": "microbusiness-toolkit",
+  "type": "code",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "If downstream consumers (apps, learning management systems, partner portals) need to programmatically access the toolkit's resource corpus, a structured export or lightweight API layer would reduce integration friction. This is a backlog item gated on downstream demand emerging — it should not be built speculatively. If demand is confirmed, the API must expose only what the schema already records (no new data collection), return correct license and attribution metadata with every response, and require no authentication for read access.",
+  "objective": "Build and publish a structured export or lightweight API over the resource corpus, exposing per-resource metadata and content in a machine-readable format with correct license and attribution, only if downstream demand is confirmed.",
+  "acceptanceCriteria": [
+    "Only built if >= 1 downstream consumer (app, LMS, partner portal) confirms a concrete integration need.",
+    "API or export exposes: resource slug, title, type, topic, language, jurisdiction, riskTier, license, version, lastReviewed, and a link or inline body.",
+    "Every response includes the correct license (CC-BY-4.0 or CC0-1.0 per resource) and attribution string.",
+    "Read access requires no authentication; rate-limiting or caching applied if hosted.",
+    "No new data collection beyond what the resource schema already records; no user tracking.",
+    "pnpm build && pnpm test && pnpm lint pass; API documented with examples."
+  ],
+  "output": "A structured export or lightweight API over the resource corpus, deployed and documented, with correct per-resource license and attribution, built only when downstream demand is confirmed.",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

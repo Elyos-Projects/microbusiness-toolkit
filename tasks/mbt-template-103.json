@@ -1,0 +1,27 @@
+{
+  "id": "mbt-template-103",
+  "title": "Invoice + receipt templates (CSV+ODS+PDF)",
+  "project": "microbusiness-toolkit",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Issuing invoices and receipts is a basic business practice that helps microentrepreneurs get paid, keep records, and establish credibility with customers and lenders. Many micro-scale operators do not issue any written record of sales. A fill-in invoice template and a receipt template — exported in CSV, ODS, and PDF — give operators a starting point that works offline and on paper. These templates are jurisdiction-neutral (no tax number fields specific to one country) and carry CC0-1.0 so there is zero attribution burden when printing or redistributing.",
+  "objective": "Author and merge fill-in invoice and receipt templates in CSV + ODS + PDF formats (CC0-1.0), with an accompanying brief guide (CC-BY-4.0) explaining what each field means, verified for arithmetic correctness and schema-validity.",
+  "acceptanceCriteria": [
+    "Original invoice template includes fields: date, invoice number, seller name, buyer name, item description, quantity, unit price, subtotal, total; no jurisdiction-specific tax fields.",
+    "Original receipt template is a simplified acknowledgment of payment with date, amount, description, and seller name.",
+    "Both templates exported in CSV + ODS + PDF; CC0-1.0 license on all template artifacts.",
+    "Accompanying brief guide (CC-BY-4.0) explains each field and when to use invoice vs receipt; plain-language at approximately CEFR B1.",
+    "Worked example uses synthetic figures verified correct; no real personal or business data.",
+    "Schema-valid; passes AJV CI validation; no brand or payment-processor content."
+  ],
+  "output": "Merged invoice and receipt template files (CSV + ODS + PDF, CC0-1.0) and brief accompanying guide (CC-BY-4.0), schema-valid, with synthetic worked example.",
+  "verifiedNeed": false,
+  "outputLicense": "CC0-1.0"
+}

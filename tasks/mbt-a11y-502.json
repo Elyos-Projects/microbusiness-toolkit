@@ -1,0 +1,26 @@
+{
+  "id": "mbt-a11y-502",
+  "title": "Pictographic / low-literacy variants of core guides",
+  "project": "microbusiness-toolkit",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Some target beneficiaries have very low literacy or are non-literate; plain-language text at CEFR B1 is still a barrier for them. Pictographic or low-literacy variants of the core guides — using diagrams, icons, and minimal text — can extend the toolkit's reach to this group. This task designs the variant format, sources or commissions appropriate openly-licensed pictograms (linking to the open-pictograms project or equivalent), and produces at least one pilot low-literacy variant for review. It links to the open-pictograms sibling project in the Elyos portfolio.",
+  "objective": "Design the pictographic/low-literacy variant format for core guides and produce at least one pilot variant, sourcing openly-licensed pictograms and producing a design spec for the broader set.",
+  "acceptanceCriteria": [
+    "Variant format designed: specification of how pictograms combine with minimal text, what complexity of concept is safe to represent pictographically, and when to defer to text.",
+    "Pictogram sources identified: uses only openly-licensed pictograms (CC0 or CC-BY); links to open-pictograms project or equivalent; no proprietary icon sets.",
+    "At least one pilot low-literacy variant produced for a core guide (e.g., the cash-book guide mbt-template-005's guide).",
+    "Pilot variant reviewed by at least one intermediary familiar with low-literacy users; feedback incorporated.",
+    "Design spec and pilot merged; format is reproducible for the rest of the core set."
+  ],
+  "output": "A merged design spec for the pictographic/low-literacy variant format and at least one pilot variant for a core guide, using openly-licensed pictograms.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

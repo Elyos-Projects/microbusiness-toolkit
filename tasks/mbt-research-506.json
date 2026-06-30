@@ -1,0 +1,27 @@
+{
+  "id": "mbt-research-506",
+  "title": "Beneficiary survey instrument + outcome dashboard",
+  "project": "microbusiness-toolkit",
+  "type": "research",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["economic-empowerment", "financial-literacy", "small-business", "open-education", "poverty-alleviation"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "The Definition of Shipped requires a beneficiary survey run by a partner organization (>= 20 respondents, 90-day window) measuring usefulness and behavior change (started keeping records, re-priced goods/services, began formalizing). Without a designed survey instrument and an outcome dashboard, the partner cannot run the survey and the project cannot report honest outcome metrics. This task is a prerequisite for mbt-research-403 and should be promoted ahead of it. The survey must be literacy-appropriate (minimal text, visual scales) and translatable.",
+  "objective": "Design and merge a beneficiary survey instrument and outcome dashboard that enables a partner organization to run the survey with >= 20 respondents, capturing usefulness and behavior-change metrics in a literacy-appropriate, translatable format.",
+  "acceptanceCriteria": [
+    "Survey instrument designed for >= 20 respondents over a 90-day rolling window; questions are literacy-appropriate (visual scales, simple language, minimal text).",
+    "Survey covers: usefulness (did the resource help you?), behavior change (did you start keeping records / re-price / begin formalizing?), format preference (print/digital/audio), and barriers encountered.",
+    "Survey is translatable: all questions are written in plain English suitable for translation; translation slots marked.",
+    "Outcome dashboard defined: how to aggregate and report results (% usefulness, % behavior change, sample size, window, honest met/not-met reporting).",
+    "Survey and dashboard merged at governance/tools/beneficiary-survey.md and governance/tools/outcome-dashboard.md.",
+    "Instrument reviewed for literacy-appropriateness by at least one practitioner familiar with the target population."
+  ],
+  "output": "A merged beneficiary survey instrument and outcome dashboard definition, literacy-appropriate and translatable, that enables a partner to run the survey and report honest outcome metrics for mbt-research-403.",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
