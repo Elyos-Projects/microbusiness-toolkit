@@ -21,10 +21,10 @@
     "Decisions D1-D6 from PLAN.md are reflected; this task blocks mbt-schema-001 and mbt-policy-003 finalization."
   ],
   "resources": [
-    "C:\\code\\elyos\\planning\\projects\\microbusiness-toolkit\\PLAN.md",
-    "C:\\code\\elyos\\packages\\schema\\src\\schemas.ts",
-    "C:\\code\\elyos\\docs\\good-deed-definition.md",
-    "C:\\code\\elyos\\CLAUDE.md"
+    "C:\\code\\hee-lee-oss\\planning\\projects\\microbusiness-toolkit\\PLAN.md",
+    "C:\\code\\hee-lee-oss\\packages\\schema\\src\\schemas.ts",
+    "C:\\code\\hee-lee-oss\\docs\\good-deed-definition.md",
+    "C:\\code\\hee-lee-oss\\CLAUDE.md"
   ],
   "output": "A merged document recording the authoring/template-format decisions and license split, plus a proposal stub at governance/proposals/microbusiness-toolkit.md, that unblocks the schema and policy tasks.",
   "requestor": "",

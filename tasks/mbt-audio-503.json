@@ -11,7 +11,7 @@
   "deliverable": "dataset",
   "tokenEstimate": "medium",
   "status": "open",
-  "context": "Beneficiaries with low literacy or who are mobile-only may prefer to listen to guides rather than read them. Read-aloud audio versions of the core guides — produced in an open format (Ogg Vorbis or MP3), licensed CC-BY-4.0, and hosted for offline download — extend the toolkit's reach to this group. This task links to the read-aloud-audio sibling project in the Elyos portfolio. Audio must not be AI-generated with a voice the licensee does not have the right to use; human narration or a clearly licensed TTS voice is required.",
+  "context": "Beneficiaries with low literacy or who are mobile-only may prefer to listen to guides rather than read them. Read-aloud audio versions of the core guides — produced in an open format (Ogg Vorbis or MP3), licensed CC-BY-4.0, and hosted for offline download — extend the toolkit's reach to this group. This task links to the read-aloud-audio sibling project in the Hee-Lee Oss portfolio. Audio must not be AI-generated with a voice the licensee does not have the right to use; human narration or a clearly licensed TTS voice is required.",
   "objective": "Produce read-aloud audio files for the core jurisdiction-neutral guides (mbt-guide-101, mbt-guide-102, and at least mbt-template-005's guide) in an open format (Ogg Vorbis or MP3), CC-BY-4.0, with correct attribution and offline-download support.",
   "acceptanceCriteria": [
     "Audio produced for at least the core guides: mbt-template-005's guide, mbt-guide-101, and mbt-guide-102.",

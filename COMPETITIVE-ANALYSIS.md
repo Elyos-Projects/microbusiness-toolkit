@@ -222,7 +222,7 @@ verification gate handles this correctly; this should be called out as a concret
 - **Reusable region-adaptable guidance engine (the big one):** the architecture here — a
   jurisdiction-neutral principles core + ISO/sector-scoped, expert-reviewed packs + a "not advice" data
   gate + product-neutrality lint + provenance/license allow-list — is **not micro-business-specific**.
-  Extract it as a shared Elyos library ("guidance-engine") that any regulated-but-helpful content
+  Extract it as a shared Hee-Lee Oss library ("guidance-engine") that any regulated-but-helpful content
   project can adopt. This is the highest-leverage spin-off.
 - **`financial-literacy-open` (parallel):** personal/household money basics (saving, debt, budgeting)
   share the unbanked-first design, rules-of-thumb pedagogy, and CC0 templates — natural sibling, shared

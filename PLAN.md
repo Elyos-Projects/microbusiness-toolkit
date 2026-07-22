@@ -34,7 +34,7 @@ stored as **machine-readable, schema-validated resources** so partners can remix
 apps, print packs, and translations.
 
 Each guide or template is a self-contained, bounded unit — **one resource = one task** with high
-fan-out — which fits Elyos' donated lane well. **Overall risk is low**, but the content sits next
+fan-out — which fits Hee-Lee Oss' donated lane well. **Overall risk is low**, but the content sits next
 to regulated domains. Anything that becomes **jurisdiction-specific** (how to register a business,
 tax-registration thresholds, choosing a legal structure) is **medium risk**: it must carry a
 mandatory **"not professional advice"** framing and be reviewed by a **domain-competent reviewer
@@ -279,7 +279,7 @@ additionally requires `sourceVerified:true` (a recorded human source-URL check).
   flagged risk (see Risks).
 - **Refusal compliance:** content that would help evade legal/tax/licensing/labor obligations,
   launder money, disguise a for-profit, or give individualized regulated advice is **refused and
-  flagged** per Elyos guardrails — regardless of framing.
+  flagged** per Hee-Lee Oss guardrails — regardless of framing.
 
 ## Quality, review & risk gates
 
@@ -322,7 +322,7 @@ These apply to **all authoring tasks** in TASKS.md.
 
 **Definition of Shipped (project).** A published, browsable toolkit with a growing, peer-reviewed
 set of guides and templates, **adopted by ≥ 1 support organization**, with downloadable open data
-(CC-BY guides + CC0 templates). Per Elyos' "delivered, not merged" bar, a resource is *delivered*
+(CC-BY guides + CC0 templates). Per Hee-Lee Oss' "delivered, not merged" bar, a resource is *delivered*
 only when: acceptance criteria met + schema-valid + CI green + editorial (and, if medium, local-
 expert) review passed + disclaimer/neutrality verified + published on the live toolkit + reachable
 by intended beneficiaries (online **or** as an offline/print pack a partner distributes).
@@ -405,7 +405,7 @@ backlog of sized-but-unscheduled work, and a complete example Task JSON for the 
 
 ## Dependencies & integrations
 
-- **Elyos pieces:** Task JSON schema (`packages/schema`), CLI workspace-prep + PR flow (donated
+- **Hee-Lee Oss pieces:** Task JSON schema (`packages/schema`), CLI workspace-prep + PR flow (donated
   lane), governance/review process, the registry.
 - **External tooling:** chosen SSG (Astro/Eleventy — TBD via spike), AJV for validation, an
   OpenDocument/CSV/PDF generation toolchain for templates, a plain-language readability checker.
@@ -439,7 +439,7 @@ backlog of sized-but-unscheduled work, and a complete example Task JSON for the 
 - **Threat surface is small:** a static site + structured data + downloadable documents; no user
   accounts, no server-side state, no PII collection in the first phases.
 - **Secrets:** none for content work; any CI/deploy tokens live in CI secrets only and are never
-  written into resources, logs, receipts, or commits (per Elyos rules).
+  written into resources, logs, receipts, or commits (per Hee-Lee Oss rules).
 - **PII / financial data:** none collected or stored. Worked examples are **synthetic**; the M4
   beneficiary survey is **partner-run, consented, aggregate/de-identified** and never gathers raw
   financial records. Contributors credited by chosen handle only.
@@ -487,10 +487,10 @@ backlog of sized-but-unscheduled work, and a complete example Task JSON for the 
 
 ## References
 
-- `C:\code\elyos\CLAUDE.md` — Elyos work rules, lanes, quality bar, refusal guardrails.
-- `C:\code\elyos\docs\good-deed-definition.md` — the 5 good-deed criteria + risk tiers.
-- `C:\code\elyos\packages\schema\src\schemas.ts` — Task JSON schema (TASKS.md maps to it).
-- `C:\code\elyos\planning\ROADMAP.md` — portfolio roadmap (Track 10 entry for this project).
+- `C:\code\hee-lee-oss\CLAUDE.md` — Hee-Lee Oss work rules, lanes, quality bar, refusal guardrails.
+- `C:\code\hee-lee-oss\docs\good-deed-definition.md` — the 5 good-deed criteria + risk tiers.
+- `C:\code\hee-lee-oss\packages\schema\src\schemas.ts` — Task JSON schema (TASKS.md maps to it).
+- `C:\code\hee-lee-oss\planning\ROADMAP.md` — portfolio roadmap (Track 10 entry for this project).
 - `governance/proposals/microbusiness-toolkit.md` — **TO BE WRITTEN** (no proposal exists yet).
 - ILO / World Bank–IFC / OECD small-business & financial-literacy materials — verification/citation
   sources (reuse only where PD/open and license-verified).

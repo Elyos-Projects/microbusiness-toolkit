@@ -11,10 +11,10 @@
   "deliverable": "pr",
   "tokenEstimate": "small",
   "status": "open",
-  "context": "The microbusiness-toolkit repo needs a working build/lint/test/validate pipeline before content authoring can begin with confidence. The scaffold must support TypeScript/ESM/pnpm workspaces (matching Elyos engineering conventions), AJV-based resource validation (from mbt-schema-001), CI on GitHub Actions, and produce clean output on pnpm build && pnpm test && pnpm lint. This task can begin in parallel with mbt-decide-000 and is independent of the schema and policy tasks.",
+  "context": "The microbusiness-toolkit repo needs a working build/lint/test/validate pipeline before content authoring can begin with confidence. The scaffold must support TypeScript/ESM/pnpm workspaces (matching Hee-Lee Oss engineering conventions), AJV-based resource validation (from mbt-schema-001), CI on GitHub Actions, and produce clean output on pnpm build && pnpm test && pnpm lint. This task can begin in parallel with mbt-decide-000 and is independent of the schema and policy tasks.",
   "objective": "Scaffold the microbusiness-toolkit repository with TypeScript/ESM/pnpm workspaces, a lint configuration, the AJV resource-validation script (stubbed until mbt-schema-001 is merged), GitHub Actions CI, and a passing pnpm build && pnpm test && pnpm lint run.",
   "acceptanceCriteria": [
-    "Repository uses TypeScript/ESM/pnpm workspaces per Elyos engineering conventions.",
+    "Repository uses TypeScript/ESM/pnpm workspaces per Hee-Lee Oss engineering conventions.",
     "pnpm build && pnpm test && pnpm lint all pass on the scaffolded repo.",
     "GitHub Actions CI runs on every PR and merge to main; CI fails if any resource JSON is schema-invalid (once schema is wired).",
     "A validate script stub is in place that can accept the resource JSON Schema from mbt-schema-001 without structural changes.",
